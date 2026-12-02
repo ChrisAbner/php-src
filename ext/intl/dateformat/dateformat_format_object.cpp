@@ -179,7 +179,7 @@ U_CFUNC PHP_FUNCTION(datefmt_format_object)
 			RETURN_FALSE;
 		}
 	} else {
-		intl_error_set(NULL, status, "the passed object must be an instance "
+		intl_error_set(NULL, U_ILLEGAL_ARGUMENT_ERROR, "the passed object must be an instance "
 			"of either IntlCalendar or DateTimeInterface");
 		RETURN_FALSE;
 	}
