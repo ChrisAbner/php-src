@@ -249,6 +249,17 @@ PHP 8.7 UPGRADE NOTES
     IntlNumberFormatter::createFromSkeleton() rejects a scale/ option in
     exponent notation, e.g. "scale/1e3".
     It is supported from icu 63.
+  . Added IntlDurationFormatter class to format a Time\Duration for people,
+    in the long, short, narrow or digital style of Intl.DurationFormat, e.g.
+    "2 hours, 5 minutes, 3 seconds" or "2:05:03". The duration is split
+    between the given largest and smallest units without converting any
+    calendar unit: a day is always 24 hours and a week 7 days. The text
+    styles can also show at most a given number of units. What is below
+    the last unit shown is truncated, never rounded.
+    It is supported from icu 67.
+    RFC: https://wiki.php.net/rfc/intl_duration_formatter
+  . enum IntlDurationFormatterStyle
+  . enum IntlDurationFormatterUnit
 
 ========================================
 8. Removed Extensions and SAPIs

@@ -41,6 +41,7 @@
 #include "locale/locale.h"
 #include "locale/locale_class.h"
 
+#include "durationformatter/durationformatter_class.h"
 #include "listformatter/listformatter_class.h"
 #include "reldateformatter/reldateformatter_class.h"
 #include "numberformatter/numberformatter_class.h"
@@ -187,6 +188,11 @@ PHP_MINIT_FUNCTION( intl )
 
 	/* Register 'NumberFormatter' PHP class */
 	formatter_register_class(  );
+
+#if U_ICU_VERSION_MAJOR_NUM >= 67
+	/* Register 'IntlDurationFormatter' PHP class */
+	durationformatter_register_class();
+#endif
 
 	/* Register 'ListFormatter' PHP class */
 	listformatter_register_class(  );

@@ -74,6 +74,7 @@ if test "$PHP_INTL" != "no"; then
     breakiterator/rulebasedbreakiterator_methods.cpp \
     breakiterator/codepointiterator_internal.cpp \
     breakiterator/codepointiterator_methods.cpp \
+    durationformatter/durationformatter_class.cpp \
     listformatter/listformatter_class.cpp \
     reldateformatter/reldateformatter_class.cpp \
     transliterator/transliterator_class.cpp \
@@ -125,6 +126,7 @@ if test "$PHP_INTL" != "no"; then
     $ext_builddir/grapheme
     $ext_builddir/idn
     $ext_builddir/locale
+    $ext_builddir/durationformatter
     $ext_builddir/listformatter
     $ext_builddir/reldateformatter
     $ext_builddir/msgformat
